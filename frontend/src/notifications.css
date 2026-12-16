@@ -1,0 +1,7 @@
+.alert-item { border: 1px solid #dbe4ef; border-radius: 12px; padding: 1rem; margin: 1rem 0; background: #f3f7fc; }
+.alert-item.alert-attention { background: #fff7e8; border-color: #e9dbc0; }
+.alert-item p { overflow-wrap: anywhere; margin: .6rem 0; }
+.alert-item small { color: #52647c; }
+.alert-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
+.alert-filter { display: flex; align-items: center; gap: .5rem; margin: .5rem 0; }
+.alert-filter input { width: auto; margin: 0; }

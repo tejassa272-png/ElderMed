@@ -1,0 +1,47 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# React and Node.js
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+backups/
+postgres_data/
+
+# Generated demonstration files
+demo/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Downloaded update archives
+eldermed-*.zip

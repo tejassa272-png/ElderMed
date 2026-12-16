@@ -1,0 +1,12 @@
+.dash-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap:12px; margin:20px 0; }
+.dash-card { border:1px solid #dbe4ef; background:#f5f8fd; padding:16px; border-radius:12px; display:grid; gap:8px; }
+.dash-card span { font-size:.85rem; color:#52647c; }
+.dash-card strong { font-size:1.9rem; line-height:1.1; }
+.dash-card.due { background:#fff5df; }
+.dash-card.overdue { background:#fae8e4; }
+.dash-card.administered { background:#e4f1eb; }
+.dash-status { display:inline-block; border-radius:12px; padding:4px 8px; background:#e4f1eb; text-transform:capitalize; font-size:.8rem; }
+.dash-status.due,.dash-status.review_required { background:#fff5df; color:#664800; }
+.dash-status.overdue { background:#fae8e4; color:#a13929; }
+.dash-progress { width:100%; height:18px; accent-color:#1477ad; margin-top:10px; }
+.dash-meta { font-size:.8rem; }
